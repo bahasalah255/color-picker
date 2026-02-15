@@ -1,0 +1,16 @@
+.form {
+ 
+  display: flex;
+  justify-content: center;
+}
+.color {
+   border: 3px solid transparent;
+  width: 400px;
+  padding: 20px 20px;
+  padding-left: 40px;
+  background-color: rgb(217, 57, 57);
+  transition: 0.3s;
+}
+.color:hover {
+  transform: translateY(-5px);
+}
